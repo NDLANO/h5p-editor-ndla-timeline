@@ -20,7 +20,7 @@
     "react-select": "^5.10.2"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.5",
+    "@babel/core": "^8.1.7",
     "@babel/preset-env": "^8.1.5",
     "@babel/preset-react": "^8.1.5",
     "@babel/preset-typescript": "^8.1.5",
@@ -41,15 +41,15 @@
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "mini-css-extract-plugin": "^2.10.2",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "sass-loader": "^17.1.1",
     "style-loader": "^4.0.0",
     "ts-loader": "^9.6.2",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.74.0",
+    "typescript-eslint": "^8.75.0",
     "webpack": "^5.113.0",
-    "webpack-cli": "^7.3.1"
+    "webpack-cli": "^7.3.3"
   },
   "browserslist": "> 0.5%, last 2 versions, Firefox ESR, not dead",
   "type": "module"
